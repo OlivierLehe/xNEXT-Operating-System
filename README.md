@@ -1,7 +1,7 @@
-# XNEXT & XNEXTOS
+# xNEXT & xNEXTOS
 *A LEGO-style, fully customizable “Next” platform—retro **and** futuristic at once*
 
-> **XNEXT** is a modular universal **Next-class motherboard** and **XNEXTOS** is its unified OS (based on NextZXOS).  
+> **xNEXT** is a modular universal **Next-class motherboard** and **xNEXTOS** is its unified OS (based on NextZXOS).  
 > One board, many “personas”: **ZX**, **CPC/CoCo**, **MSX**, **Apple II**, **Macintosh (68k)**, **Commodore (VIC-20/C64/C128)**, **Amiga**, **Atari 8/16-bit**, and **early x86**.
 
 ## Who it’s for
@@ -18,7 +18,7 @@
 
 ---
 
-## XNEXT Motherboard — Totally Customizable Hardware
+## xNEXT Motherboard — Totally Customizable Hardware
 **Form factor & manufacturing**
 - **PCB:** 300 × 150 mm, **4-layer FR-4**, through-hole I/O for robustness, 4× M3 standoffs  
 - **Brains:** management **MCU** (STM32H7 / RP2040) + one or two **FPGAs** (ECP5-85K / Artix-7 class)  
@@ -61,17 +61,17 @@
 - **GPIO 40-pin** (general-purpose)  
 - **I²C / SPI / UART** headers for add-ons and carts  
 - **JTAG** for FPGA/MCU programming & debug  
-- **Mezzanine IDs:** each slot includes an **I²C EEPROM** for auto-detect & driver selection in XNEXTOS
+- **Mezzanine IDs:** each slot includes an **I²C EEPROM** for auto-detect & driver selection in xNEXTOS
 
 ---
 
 ## Keyboards & Layouts
 Use matrix adapters, PS/2 or USB: **ZX Spectrum Next**, **CPC**, **MSX**, **C64**, **Atari**, **Apple II**, **Mac 68k**, **Amiga**, **PC**.  
-XNEXTOS maps scancodes/legends per persona; save **hardware profiles** and switch instantly.
+xNEXTOS maps scancodes/legends per persona; save **hardware profiles** and switch instantly.
 
 ---
 
-## XNEXTOS (based on NextZXOS)
+## xNEXTOS (based on NextZXOS)
 - **Compatibility Mode:** boots each persona with **correct timings, video, sound, and keyboard maps** (BASIC/OS behaves as expected).  
 - **Extended Mode:** filesystem, **package manager**, network stack, and clean **APIs** (graphics, audio, input, storage, net).  
 - **Desktop Mode (optional):** with the **Raspberry** module you get a **modern browser**, **email**, and a **light office suite**—then jump back to retro instantly.
@@ -81,7 +81,7 @@ XNEXTOS maps scancodes/legends per persona; save **hardware profiles** and switc
 ---
 
 ## Supported Personas (examples)
-**ZXNext**, **CPCNext**, **CommodoreNext** (VIC-20/C64/C128), **MSXNext** (1/2/2+/“3”), **AtariXL/XENext**, **AppleNext** (Apple II), **MacintoshNext** (68k), **AmigaNext**, **x86Next** (8086→Pentium-class).  
+**ZxNEXT**, **CPCNext**, **CommodoreNext** (VIC-20/C64/C128), **MSxNEXT** (1/2/2+/“3”), **AtariXL/XENext**, **AppleNext** (Apple II), **MacintoshNext** (68k), **AmigaNext**, **x86Next** (8086→Pentium-class).  
 > **ROM/IP:** original ROMs are not bundled; user-supplied where required. We prefer open cores or licensed IP.
 
 ---
@@ -102,7 +102,7 @@ XNEXTOS maps scancodes/legends per persona; save **hardware profiles** and switc
 ---
 
 ## Roadmap (short)
-- **EVT (prototype):** bring-up HDMI/VGA, SD boot, audio (incl. **MIDI**), USB/Ethernet; ZXNext & CPCNext first.  
+- **EVT (prototype):** bring-up HDMI/VGA, SD boot, audio (incl. **MIDI**), USB/Ethernet; ZxNEXT & CPCNext first.  
 - **DVT (beta):** finalize mezzanine pinouts, measure latency/SI, stabilize SDK; add Commodore/MSX/Atari/Apple/Mac/Amiga/x86 personas.  
 - **PVT (release):** production tuning, docs/translations, curated app gallery.
 
@@ -127,7 +127,7 @@ XNEXTOS maps scancodes/legends per persona; save **hardware profiles** and switc
 ## Public To-Do
 - [ ] **Connector map & back-panel** (final dimensions)  
 - [ ] **Final mezzanine pinouts** (GPU / Music / CPU) + **power budgets**  
-- [ ] XNEXTOS images (SD1) and sample packs (SD2)  
+- [ ] xNEXTOS images (SD1) and sample packs (SD2)  
 - [ ] Unified SDK (BASIC/C/ASM) + cross-persona samples  
 - [ ] Assembly guide (slots / keyboards / profiles)
 
